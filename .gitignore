@@ -1,0 +1,17 @@
+output
+target/
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Node / Next.js (the website, later)
+node_modules/
+.next/
+
+# Secrets
+.env
+.env.local
